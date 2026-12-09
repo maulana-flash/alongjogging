@@ -1,0 +1,2 @@
+ALTER TABLE advertisements
+  MODIFY ad_type VARCHAR(80) NOT NULL DEFAULT 'UMKM';
